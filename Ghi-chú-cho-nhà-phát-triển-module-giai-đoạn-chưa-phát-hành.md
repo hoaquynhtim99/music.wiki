@@ -7,3 +7,18 @@ Ngày cập nhật
 Nội dung
 Câu lệnh SQL hoặc code
 ```
+
+### 17/03/2017
+
+Thêm một số trường cho bảng định dạng bài hát và video:
+
+```sql
+ALTER TABLE `nv4_ca_nhac_quality_song` ADD `online_supported` TINYINT(1) UNSIGNED NOT NULL DEFAULT '0' AFTER `time_update`;
+ALTER TABLE `nv4_ca_nhac_quality_video` ADD `online_supported` TINYINT(1) UNSIGNED NOT NULL DEFAULT '0' AFTER `time_update`;
+
+ALTER TABLE `nv4_ca_nhac_quality_song` ADD `weight` SMALLINT(4) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Sắp thứ tự' AFTER `is_default`;
+ALTER TABLE `nv4_ca_nhac_quality_video` ADD `weight` SMALLINT(4) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Sắp thứ tự' AFTER `is_default`;
+
+ALTER TABLE `nv4_ca_nhac_quality_song` ADD INDEX `online_supported` (`online_supported`);
+ALTER TABLE `nv4_ca_nhac_quality_video` ADD INDEX `online_supported` (`online_supported`);
+```
