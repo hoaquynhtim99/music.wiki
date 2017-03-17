@@ -22,3 +22,5 @@ ALTER TABLE `nv4_ca_nhac_quality_video` ADD `weight` SMALLINT(4) UNSIGNED NOT NU
 ALTER TABLE `nv4_ca_nhac_quality_song` ADD INDEX `online_supported` (`online_supported`);
 ALTER TABLE `nv4_ca_nhac_quality_video` ADD INDEX `online_supported` (`online_supported`);
 ```
+
+Đổi thư mục upload `music/album` thành `music/albums`
