@@ -13,7 +13,7 @@ Câu lệnh SQL hoặc code
 Thay đổi cấu trúc bảng config
 
 ```sql
-ALTER TABLE `nv4_ca_nhac_config` CHANGE `config_value_vi` `config_value_vi` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '';
+ALTER TABLE `nv4_ca_nhac_config` CHANGE `config_value_vi` `config_value_vi` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL;
 ```
 
 Thêm một số trường cho bảng định dạng bài hát và video:
