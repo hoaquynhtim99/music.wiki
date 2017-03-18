@@ -8,6 +8,14 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 18/03/2017
+
+Thêm trường cấu hình hiển thị ở trang list
+
+```sql
+ALTER TABLE `nv4_ca_nhac_categories` ADD `show_inalbum` TINYINT(1) UNSIGNED NOT NULL DEFAULT '0' AFTER `time_update`, ADD `show_invideo` TINYINT(1) UNSIGNED NOT NULL DEFAULT '0' AFTER `show_inalbum`;
+```
+
 ### 17/03/2017
 
 Thay đổi cấu trúc bảng config
