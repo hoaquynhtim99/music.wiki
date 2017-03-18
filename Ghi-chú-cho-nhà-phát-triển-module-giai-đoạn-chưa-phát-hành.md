@@ -10,6 +10,13 @@ Câu lệnh SQL hoặc code
 
 ### 18/03/2017
 
+Sửa bảng danh mục
+
+```sql
+ALTER TABLE `nv4_ca_nhac_categories` CHANGE `vi_cat_introtext` `vi_cat_abintrotext` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, 
+CHANGE `vi_cat_keywords` `vi_cat_abkeywords` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL;
+```
+
 Thêm trường cấu hình hiển thị ở trang list
 
 ```sql
