@@ -13,8 +13,16 @@ Câu lệnh SQL hoặc code
 Sửa bảng danh mục
 
 ```sql
-ALTER TABLE `nv4_ca_nhac_categories` CHANGE `vi_cat_introtext` `vi_cat_abintrotext` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, 
+ALTER TABLE `nv4_ca_nhac_categories` 
+CHANGE `vi_cat_introtext` `vi_cat_abintrotext` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, 
 CHANGE `vi_cat_keywords` `vi_cat_abkeywords` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL;
+
+ALTER TABLE `nv4_ca_nhac_categories` ADD `vi_cat_absitetitle` VARCHAR(250) NOT NULL DEFAULT '' AFTER `vi_cat_alias`;
+
+ALTER TABLE `nv4_ca_nhac_categories` 
+ADD `vi_cat_mvsitetitle` VARCHAR(250) NOT NULL DEFAULT '' AFTER `vi_cat_abkeywords`, 
+ADD `vi_cat_mvintrotext` TEXT NOT NULL AFTER `vi_cat_mvsitetitle`, 
+ADD `vi_cat_mvkeywords` TEXT NOT NULL AFTER `vi_cat_mvintrotext`;
 ```
 
 Thêm trường cấu hình hiển thị ở trang list
