@@ -8,6 +8,15 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 19/03/2017
+
+Sửa bảng bài hát
+
+```sql
+ALTER TABLE `nv4_ca_nhac_songs` 
+CHANGE `album_id` `album_ids` VARCHAR(250) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '' COMMENT 'Danh sách album của bài hát có dạng id1,id2,id3,...';
+```
+
 ### 18/03/2017
 
 Sửa bảng danh mục
