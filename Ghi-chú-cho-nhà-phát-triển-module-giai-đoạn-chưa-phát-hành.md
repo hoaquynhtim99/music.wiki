@@ -19,6 +19,22 @@ ALTER TABLE `nv4_ca_nhac_artists` CHANGE `singer_id` `artist_id` SMALLINT(4) UNS
 
 ALTER TABLE `nv4_ca_nhac_artists` DROP INDEX `singer_code`, ADD UNIQUE `artist_code` (`artist_code`) USING BTREE;
 ALTER TABLE `nv4_ca_nhac_artists` DROP INDEX `vi_singer_searchkey`, ADD INDEX `vi_artist_searchkey` (`vi_artist_searchkey`) USING BTREE;
+
+ALTER TABLE `nv4_ca_nhac_artists` ADD `artist_type` SMALLINT(4) UNSIGNED NOT NULL DEFAULT '0' COMMENT '0: Ca sĩ, 1: Nhạc sĩ, 2: Ca+Nhạc sĩ' AFTER `artist_code`;
+ALTER TABLE `nv4_ca_nhac_artists` ADD INDEX `artist_type` (`artist_type`);
+
+ALTER TABLE `nv4_ca_nhac_artists` CHANGE `vi_artist_nickname` `vi_singer_nickname` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_artist_prize` `vi_singer_prize` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, CHANGE `vi_artist_info` `vi_singer_info` MEDIUMTEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, CHANGE `vi_artist_introtext` `vi_singer_introtext` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, CHANGE `vi_artist_keywords` `vi_singer_keywords` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL;
+
+ALTER TABLE `nv4_ca_nhac_artists` 
+ADD vi_author_nickname varchar(255) NOT NULL DEFAULT '' AFTER `vi_singer_nickname`,
+ADD vi_author_prize text NOT NULL AFTER vi_author_nickname,
+ADD vi_author_info mediumtext NOT NULL AFTER vi_author_prize,
+ADD vi_author_introtext text NOT NULL AFTER vi_author_info,
+ADD vi_author_keywords text NOT NULL AFTER vi_author_introtext;
+
+ALTER TABLE `nv4_ca_nhac_artists` CHANGE `stat_albums` `stat_singer_albums` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số albums của ca sĩ', CHANGE `stat_songs` `stat_singer_songs` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số bài hát của ca sĩ', CHANGE `stat_videos` `stat_singer_videos` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số video của ca sĩ';
+
+ALTER TABLE `nv4_ca_nhac_artists` ADD `stat_author_songs` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số bài hát của nhạc sĩ' AFTER `stat_singer_videos`, ADD `stat_author_videos` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số video của nhạc sĩ' AFTER `stat_author_songs`;
 ```
 
 ### 21/03/2017
