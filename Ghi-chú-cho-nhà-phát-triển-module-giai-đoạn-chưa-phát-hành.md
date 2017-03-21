@@ -8,6 +8,19 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 22/03/2017
+
+Gộp bảng singers và authors thành artists
+
+```sql
+DROP TABLE `nv4_ca_nhac_authors`;
+RENAME TABLE `nv4_ca_nhac_singers` TO `nv4_ca_nhac_artists`;
+ALTER TABLE `nv4_ca_nhac_artists` CHANGE `singer_id` `artist_id` SMALLINT(4) UNSIGNED NOT NULL AUTO_INCREMENT, CHANGE `singer_code` `artist_code` VARCHAR(5) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'Ký tự A-Z0-9. Độ dài 5 ký tự.', CHANGE `singer_birthday` `artist_birthday` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Sinh nhật', CHANGE `singer_birthday_lev` `artist_birthday_lev` SMALLINT(4) UNSIGNED NOT NULL DEFAULT '0' COMMENT '1,2,3', CHANGE `vi_singer_name` `vi_artist_name` VARCHAR(250) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_singer_alias` `vi_artist_alias` VARCHAR(250) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_singer_searchkey` `vi_artist_searchkey` VARCHAR(250) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_singer_nickname` `vi_artist_nickname` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_singer_realname` `vi_artist_realname` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_singer_hometown` `vi_artist_hometown` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '', CHANGE `vi_singer_prize` `vi_artist_prize` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, CHANGE `vi_singer_info` `vi_artist_info` MEDIUMTEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, CHANGE `vi_singer_introtext` `vi_artist_introtext` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL, CHANGE `vi_singer_keywords` `vi_artist_keywords` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL;
+
+ALTER TABLE `nv4_ca_nhac_artists` DROP INDEX `singer_code`, ADD UNIQUE `artist_code` (`artist_code`) USING BTREE;
+ALTER TABLE `nv4_ca_nhac_artists` DROP INDEX `vi_singer_searchkey`, ADD INDEX `vi_artist_searchkey` (`vi_artist_searchkey`) USING BTREE;
+```
+
 ### 21/03/2017
 
 Thêm một số cấu hình
