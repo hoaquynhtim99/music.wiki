@@ -8,6 +8,41 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 21/03/2017
+
+Thêm một số cấu hình
+
+```sql
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('limit_singers_displayed', '3', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('various_artists', 'Various Artists', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('unknow_singer', 'Unknow Singer', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_code_prefix_singer', 'at', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_code_prefix_playlist', 'pl', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_code_prefix_album', 'ab', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_code_prefix_video', 'mv', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_code_prefix_cat', 'gr', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_code_prefix_song', 'so', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_op_alias_prefix_song', '', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_op_alias_prefix_album', 'album-', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('gird_albums_percat_nums', '12', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('gird_albums_incat_nums', '24', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_show_header', '1', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_headtext_length', '150', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_view_singer_tabs_alias_song', 'bai-hat', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_view_singer_tabs_alias_album', 'album', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_view_singer_tabs_alias_video', 'video', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_view_singer_tabs_alias_profile', 'tieu-su', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_main_num_songs', '10', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_main_num_videos', '12', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_main_num_albums', '12', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_detail_num_songs', '30', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_detail_num_videos', '24', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('view_singer_detail_num_albums', '24', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_sitetitle_album', 'Album mới, album hot nhiều ca sỹ', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_keywords_album', 'album, album moi, album hot', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_description_album', 'Album mới , album hot tuyển chọn các ca sỹ Việt Nam và quốc tế.', NULL);
+```
+
 ### 19/03/2017
 
 Sửa bảng bài hát
