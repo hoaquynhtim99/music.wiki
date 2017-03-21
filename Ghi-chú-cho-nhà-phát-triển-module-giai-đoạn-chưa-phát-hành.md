@@ -37,6 +37,13 @@ ALTER TABLE `nv4_ca_nhac_artists` CHANGE `stat_albums` `stat_singer_albums` INT(
 ALTER TABLE `nv4_ca_nhac_artists` ADD `stat_author_songs` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số bài hát của nhạc sĩ' AFTER `stat_singer_videos`, ADD `stat_author_videos` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số video của nhạc sĩ' AFTER `stat_author_songs`;
 ```
 
+Xóa thư mục upload `authors` và `authors_cover`. Đổi thư mục `singers` thành `artists` và `singers_cover` thành `artist_cover`
+
+```sql
+UPDATE `nv4_ca_nhac_artists` SET `resource_avatar`=REPLACE(`resource_avatar`, 'singers/', 'artists/');
+UPDATE `nv4_ca_nhac_artists` SET `resource_cover`=REPLACE(`resource_cover`, 'singers_cover/', 'artists_cover/');
+```
+
 ### 21/03/2017
 
 Thêm một số cấu hình
