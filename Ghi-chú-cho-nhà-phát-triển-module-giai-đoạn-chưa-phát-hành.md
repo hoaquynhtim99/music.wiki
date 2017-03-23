@@ -16,6 +16,7 @@ Bổ sung cấu hình ảnh chia sẻ
 INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('fb_share_image', '/themes/default/images/music/fb-share.jpg', NULL);
 INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('fb_share_image_witdh', '1910', NULL);
 INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('fb_share_image_height', '1000', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('fb_share_image_mime', 'image/jpeg', NULL);
 ```
 
 ### 22/03/2017
