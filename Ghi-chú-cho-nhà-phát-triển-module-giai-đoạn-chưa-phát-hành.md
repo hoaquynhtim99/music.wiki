@@ -8,6 +8,14 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 23/03/2017
+
+Bổ sung cấu hình ảnh chia sẻ
+
+```sql
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('fb_share_image', '/themes/default/images/music/fb-share.jpg', NULL);
+```
+
 ### 22/03/2017
 
 Gộp bảng singers và authors thành artists
