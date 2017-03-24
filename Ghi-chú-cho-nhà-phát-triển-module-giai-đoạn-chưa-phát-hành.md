@@ -8,6 +8,19 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 24/03/2017
+
+Thêm một số cấu hình
+
+```sql
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_sitetitle_video', 'Video, MV nhạc chọn lọc', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_keywords_video', 'video, mv, video nhac, mv nhac', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_description_video', 'Video, MV mới nhất tuyển chọn MV chất lượng cao của các ca sỹ trong nước và quốc tế.', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_sitetitle_singer', 'Nghệ sĩ, ca sĩ Việt Nam và quốc tế', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_keywords_singer', 'ca sy, nghe sy, profile nghe sy', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_description_singer', 'Nghệ sĩ, ca sĩ thông tin các nghệ sỹ, ca sỹ trong nước và quốc tế', NULL);
+```
+
 ### 23/03/2017
 
 Bổ sung cấu hình ảnh chia sẻ
