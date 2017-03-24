@@ -19,6 +19,9 @@ INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config
 INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_sitetitle_singer', 'Nghệ sĩ, ca sĩ Việt Nam và quốc tế', NULL);
 INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_keywords_singer', 'ca sy, nghe sy, profile nghe sy', NULL);
 INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('arr_funcs_description_singer', 'Nghệ sĩ, ca sĩ thông tin các nghệ sỹ, ca sỹ trong nước và quốc tế', NULL);
+
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('gird_videos_percat_nums', '12', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('gird_videos_incat_nums', '24', NULL);
 ```
 
 ### 23/03/2017
