@@ -8,6 +8,13 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 27/03/2017
+
+```sql
+ALTER TABLE `nv4_ca_nhac_artists` ADD `vi_artist_alphabet` VARCHAR(1) NOT NULL DEFAULT '' AFTER `vi_artist_alias`;
+ALTER TABLE `nv4_ca_nhac_artists` ADD INDEX `vi_artist_alphabet` (`vi_artist_alphabet`);
+```
+
 ### 24/03/2017
 
 Thêm một số cấu hình
