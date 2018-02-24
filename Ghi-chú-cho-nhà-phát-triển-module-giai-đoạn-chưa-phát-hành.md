@@ -8,6 +8,17 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 25/02/2018
+
+Thêm một số cấu hình
+
+```sql
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('res_default_album_avatar', 'albums/album-art-cover.jpg', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('res_default_singer_avatar', 'artists/singer-art.jpg', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('res_default_author_avatar', 'artists/singer-art.jpg', NULL);
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('res_default_video_avatar', 'videos/video-art-cover.jpg', NULL);
+```
+
 ### 27/03/2017
 
 ```sql
