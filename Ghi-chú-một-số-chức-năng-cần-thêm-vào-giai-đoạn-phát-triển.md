@@ -1,0 +1,1 @@
+Cần thiết lập cấu hình cắt ảnh thumb khi cài đặt module
