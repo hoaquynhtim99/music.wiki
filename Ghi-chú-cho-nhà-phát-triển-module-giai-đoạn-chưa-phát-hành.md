@@ -8,6 +8,14 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 07/03/2018
+
+Thêm trường chứa file lời bài hát
+
+```sql
+ALTER TABLE `nv4_ca_nhac_songs` ADD `vi_song_lyric` VARCHAR(255) NOT NULL DEFAULT '' AFTER `vi_song_keywords`;
+```
+
 ### 25/02/2018
 
 Thêm một số cấu hình
