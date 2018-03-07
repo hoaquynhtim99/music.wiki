@@ -25,6 +25,8 @@ CREATE TABLE IF NOT EXISTS nv4_ca_nhac_songs_caption (
   KEY is_default (is_default),
   KEY status (status)
 ) ENGINE=MyISAM;
+
+ALTER TABLE `nv4_ca_nhac_songs` ADD `caption_supported` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Các ngôn ngữ hỗ trợ lời karaoke có dạng vi,en,fr,...' AFTER `show_inhome`, ADD INDEX `caption_supported` (`caption_supported`);
 ```
 
 ### 25/02/2018
