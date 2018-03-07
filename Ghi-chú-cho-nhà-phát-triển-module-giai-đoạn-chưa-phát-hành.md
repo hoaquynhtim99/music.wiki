@@ -10,10 +10,21 @@ Câu lệnh SQL hoặc code
 
 ### 07/03/2018
 
-Thêm trường chứa file lời bài hát
+Thêm bảng chứa file lời bài hát
 
 ```sql
-ALTER TABLE `nv4_ca_nhac_songs` ADD `vi_song_lyric` VARCHAR(255) NOT NULL DEFAULT '' AFTER `vi_song_keywords`;
+CREATE TABLE IF NOT EXISTS nv4_ca_nhac_songs_caption (
+  song_id int(11) unsigned NOT NULL,
+  caption_lang varchar(10) NOT NULL,
+  caption_file varchar(255) NOT NULL DEFAULT '' COMMENT 'File lời bài hát',
+  caption_data text NOT NULL COMMENT 'Dữ liệu dạng text',
+  is_default tinyint(1) NOT NULL DEFAULT '0',
+  weight smallint(4) unsigned NOT NULL DEFAULT '0' COMMENT 'Sắp thứ tự',
+  status smallint(4) NOT NULL DEFAULT '0',
+  UNIQUE KEY song_id (song_id, caption_lang),
+  KEY is_default (is_default),
+  KEY status (status)
+) ENGINE=MyISAM;
 ```
 
 ### 25/02/2018
