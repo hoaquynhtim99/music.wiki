@@ -10,6 +10,14 @@ Câu lệnh SQL hoặc code
 
 ### 11/03/2018
 
+Thêm thống kê số comment cho các đối tượng
+
+```sql
+ALTER TABLE `nv4_ca_nhac_songs` ADD `stat_comments` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số bình luận' AFTER `stat_likes`;
+ALTER TABLE `nv4_ca_nhac_albums` ADD `stat_comments` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số bình luận' AFTER `stat_likes`;
+ALTER TABLE `nv4_ca_nhac_videos` ADD `stat_comments` INT(11) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Số bình luận' AFTER `stat_likes`;
+```
+
 Tích hợp comment
 
 ```sql
