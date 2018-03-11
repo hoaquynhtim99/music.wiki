@@ -8,6 +8,24 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 11/03/2018
+
+```sql
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'auto_postcomm', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'allowed_comm', '4');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'view_comm', '6');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'setcomm', '4');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'activecomm', '1');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'emailcomm', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'adminscomm', '');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'sortcomm', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'captcha', '1');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'perpagecomm', '5');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'timeoutcomm', '360');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'allowattachcomm', '0');
+INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'alloweditorcomm', '0');
+```
+
 ### 07/03/2018
 
 Thêm bảng chứa file lời bài hát
