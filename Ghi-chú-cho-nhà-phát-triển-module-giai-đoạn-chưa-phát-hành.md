@@ -10,6 +10,8 @@ Câu lệnh SQL hoặc code
 
 ### 11/03/2018
 
+Tích hợp comment
+
 ```sql
 INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'auto_postcomm', '0');
 INSERT INTO nv4_config (lang, module, config_name, config_value) VALUES ('vi', 'ca-nhac', 'allowed_comm', '4');
