@@ -1,0 +1,1 @@
+> Các ghi chú phát triển kể từ phiên bản 4.3.00. Trong giai đoạn phát hành module chính thức, người dùng vẫn không nên sửa vào giao diện để hạn chế phải cập nhật giao diện.
