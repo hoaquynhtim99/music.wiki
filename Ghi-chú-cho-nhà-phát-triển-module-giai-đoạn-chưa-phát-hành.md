@@ -8,6 +8,41 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 18/08/2019
+
+Thêm chức năng bảng xếp hạng âm nhạc
+
+```sql
+CREATE TABLE IF NOT EXISTS nv4_ca_nhac_charts (
+  chart_id int(11) unsigned NOT NULL AUTO_INCREMENT,
+  chart_week smallint(3) unsigned NOT NULL DEFAULT '0' COMMENT 'Tuần',
+  chart_year smallint(5) unsigned NOT NULL DEFAULT '0' COMMENT 'Năm',
+  chart_time int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Unix timestamp tại thứ 2 của tuần',
+  cat_id smallint(4) unsigned NOT NULL DEFAULT '0' COMMENT 'Thể loại ví dụ Việt Nam, Âu Mĩ, Hàn Quốc',
+  object_name varchar(10) NOT NULL DEFAULT '' COMMENT 'Loại xếp hạng: song,album,video',
+  object_id int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'ID đối tượng',
+  view_hits int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Số lượt nghe',
+  view_rate double unsigned NOT NULL DEFAULT '0' COMMENT 'Trọng số điểm nghe',
+  like_hits int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Số lượt yêu thích',
+  like_rate double NOT NULL DEFAULT '0' COMMENT 'Trọng số yêu thích',
+  comment_hits int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Số lượt bình luận',
+  comment_rate double NOT NULL DEFAULT '0' COMMENT 'Trọng số bình luận',
+  share_hits int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Số lượt chia sẻ',
+  share_rate double NOT NULL DEFAULT '0' COMMENT 'Trọng số chia sẻ',
+  summary_scores double NOT NULL DEFAULT '0' COMMENT 'Tổng số điểm quy đổi',
+  summary_order smallint(3) unsigned NOT NULL DEFAULT '0' COMMENT 'Xếp hạng từ 1 đến 100',
+  PRIMARY KEY chart_id (chart_id),
+  KEY chart_week (chart_week),
+  KEY chart_year (chart_year),
+  KEY chart_time (chart_time),
+  KEY cat_id (cat_id),
+  KEY object_name (object_name),
+  KEY object_id (object_id),
+  KEY summary_scores (summary_scores),
+  KEY summary_order (summary_order)
+) ENGINE=MyISAM;
+```
+
 ### 11/03/2018
 
 Thêm thống kê số comment cho các đối tượng
