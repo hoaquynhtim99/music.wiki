@@ -64,6 +64,36 @@ CREATE TABLE IF NOT EXISTS nv4_ca_nhac_chart_tmps (
   KEY object_id (object_id),
   KEY summary_scores (summary_scores)
 ) ENGINE=MyISAM;
+
+CREATE TABLE IF NOT EXISTS nv4_ca_nhac_chart_categories (
+  cat_id smallint(4) unsigned NOT NULL AUTO_INCREMENT,
+  cat_code varchar(2) NOT NULL COMMENT 'Ký tự A-Z0-9. Độ dài 2 ký tự.',
+  resource_cover varchar(255) NOT NULL COMMENT 'Cover mặc định',
+  time_add int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Tạo lúc',
+  time_update int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Cập nhật lúc',
+  cat_ids text NOT NULL COMMENT 'ID các thể loại thuộc BXH, phân cách bởi dấu phảy',
+  weight smallint(4) unsigned NOT NULL DEFAULT '0' COMMENT 'Sắp thứ tự',
+  status smallint(4) NOT NULL DEFAULT '0',
+  PRIMARY KEY (cat_id),
+  UNIQUE KEY cat_code (cat_code),
+  KEY status (status)
+) ENGINE=MyISAM;
+
+ALTER TABLE nv4_ca_nhac_chart_categories
+    ADD vi_cat_name varchar(250) NOT NULL DEFAULT '',
+    ADD vi_cat_alias varchar(250) NOT NULL DEFAULT '',
+    ADD vi_cat_absitetitle varchar(250) NOT NULL DEFAULT '',
+    ADD vi_cat_abintrotext text NOT NULL,
+    ADD vi_cat_abkeywords text NOT NULL,
+    ADD vi_cat_abbodytext text NOT NULL,
+    ADD vi_cat_mvsitetitle varchar(250) NOT NULL DEFAULT '',
+    ADD vi_cat_mvintrotext text NOT NULL,
+    ADD vi_cat_mvkeywords text NOT NULL,
+    ADD vi_cat_mvbodytext text NOT NULL,
+    ADD vi_cat_sositetitle varchar(250) NOT NULL DEFAULT '',
+    ADD vi_cat_sointrotext text NOT NULL,
+    ADD vi_cat_sokeywords text NOT NULL,
+    ADD vi_cat_sobodytext text NOT NULL;
 ```
 
 ### 11/03/2018
