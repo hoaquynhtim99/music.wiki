@@ -8,6 +8,18 @@ Nội dung
 Câu lệnh SQL hoặc code
 ```
 
+### 08/09/2019
+
+Chỉnh lại danh sách yêu thích bài hát, album, MV của thành viên
+
+```sql
+ALTER TABLE `nv4_ca_nhac_user_favorite_albums` ADD `is_removed` TINYINT(1) NOT NULL DEFAULT '0' COMMENT 'Đã loại bỏ' AFTER `time_add`, ADD `time_removed` INT(11) NOT NULL DEFAULT '0' COMMENT 'Thời gian loại bỏ' AFTER `is_removed`, ADD INDEX `is_removed` (`is_removed`);
+
+ALTER TABLE `nv4_ca_nhac_user_favorite_videos` ADD `is_removed` TINYINT(1) NOT NULL DEFAULT '0' COMMENT 'Đã loại bỏ' AFTER `time_add`, ADD `time_removed` INT(11) NOT NULL DEFAULT '0' COMMENT 'Thời gian loại bỏ' AFTER `is_removed`, ADD INDEX `is_removed` (`is_removed`);
+
+ALTER TABLE `nv4_ca_nhac_user_favorite_songs` ADD `is_removed` TINYINT(1) NOT NULL DEFAULT '0' COMMENT 'Đã loại bỏ' AFTER `time_add`, ADD `time_removed` INT(11) NOT NULL DEFAULT '0' COMMENT 'Thời gian loại bỏ' AFTER `is_removed`, ADD INDEX `is_removed` (`is_removed`);
+```
+
 ### 18/08/2019
 
 Thêm chức năng bảng xếp hạng âm nhạc
