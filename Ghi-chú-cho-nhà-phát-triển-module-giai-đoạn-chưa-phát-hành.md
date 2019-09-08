@@ -10,6 +10,10 @@ Câu lệnh SQL hoặc code
 
 ### 08/09/2019
 
+```sql
+INSERT INTO `nv4_ca_nhac_config` (`config_name`, `config_value_default`, `config_value_vi`) VALUES ('current_chart_time', '0', NULL);
+```
+
 Chỉnh lại danh sách yêu thích bài hát, album, MV của thành viên
 
 ```sql
